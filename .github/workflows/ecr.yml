@@ -10,5 +10,5 @@ jobs:
     with:
       runner: self-hosted
       registry: ecr
-      image: A439996178603.dkr.ecr.us-east-1.amazonaws.com/amit-registry
-      aws-region: REGION
+      image: 439996178603.dkr.ecr.us-east-1.amazonaws.com/amit-registry
+      aws-region: us-east-1
